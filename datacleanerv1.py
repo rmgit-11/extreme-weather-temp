@@ -9,7 +9,7 @@ MAX_GAP = 3       # Gaps of 1 to MAX_GAP days between extreme days count as "sho
 
 
 # Locate data + only have csv files
-folder = Path("~/Desktop/weatherproject/heathrowdata").expanduser()
+folder = Path(__file__).parent/"data"
 files = sorted(folder.glob("*.csv"))
 if not files:
     raise FileNotFoundError(f"No CSV files found in {folder}")
@@ -92,8 +92,6 @@ def main():
     # Prints total number of outliers
     print(f'There are {len(extreme.index)} outliers across the whole dataset, represented by red dots on the graph.')
 
-    apr_oct_outliers = extreme.index.month.isin([4, 10]).sum()
-    print(f'There were {apr_oct_outliers} extreme data points in April.')
 
     # Plots graph with red dot extremes
     first_year, last_year = daily.index.year.min(), daily.index.year.max()
