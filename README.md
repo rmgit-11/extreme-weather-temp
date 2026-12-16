@@ -1,6 +1,6 @@
 # Extreme temperature clustering: Heathrow 2010-2019
 
-I built this over a weekend to test whether extreme hot days are independent of each other
+I built this over a weekend to test whether extreme hot / cold days are independent of each other
 
 ## What it does
 I took daily temperature data from the Met Office MIDAS Open site (Heathrow, 2010 to 2019, about 3,700 days) and only kept the columns needed
